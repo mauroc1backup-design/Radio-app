@@ -32,7 +32,7 @@ class RadioService : Service() {
                 // handleAudioFocus = false  -> NON si ferma con chiamate/altre app
                 setAudioAttributes(
                     AudioAttributes.Builder()
-                        .setUsage(C.USAGE_MEDIA)
+                        setUsage(C.USAGE_ASSISTANCE_NAVIGATION_GUIDANCE)
                         .setContentType(C.AUDIO_CONTENT_TYPE_MUSIC)
                         .build(),
                     /* handleAudioFocus = */ false
